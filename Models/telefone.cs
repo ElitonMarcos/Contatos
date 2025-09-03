@@ -35,6 +35,8 @@ namespace Contatos.Models
             Trabalho = 3,
             [Display(Name = "WhatsApp")]
             WhatsApp = 4,
+            [Display(Name = "Recado")]
+            Recado = 5,
         }
 
     }
